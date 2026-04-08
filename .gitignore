@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# OS / editor
+Thumbs.db
+.vscode/
+.idea/
+
+# Framer / design exports
+*.tmp
+*.bak
+
+# Python cache, if any tooling gets added later
+__pycache__/
+*.pyc
